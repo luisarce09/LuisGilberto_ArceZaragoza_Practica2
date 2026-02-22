@@ -1,0 +1,14 @@
+Reflexión y Respuestas
+1. ¿Qué diferencia observas entre un nodo y una escena?
+El nodo es el elemento atómico; realiza una función específica (mostrar una imagen, reproducir un sonido, procesar física). La escena es un conjunto de nodos organizados jerárquicamente que trabajan juntos para cumplir un propósito más complejo. En Godot, la línea es delgada porque una escena, una vez guardada, se comporta y se puede utilizar como si fuera un solo nodo dentro de otra escena.
+
+2. ¿Por qué es importante la jerarquía de nodos (qué hijo depende de qué padre)?
+La jerarquía establece una relación de herencia de transformaciones y estados. Si mueves, escalas o rotas a un padre, todos sus hijos se moverán con él automáticamente. Además, el orden en el árbol determina el orden de procesamiento y renderizado: los padres suelen inicializarse antes que sus hijos, y en 2D, los nodos que están más abajo en la lista se dibujan sobre los que están arriba.
+
+3. ¿Cómo se relaciona el Inspector con el Viewport?
+El Viewport es la representación visual y espacial de tu juego; es donde colocas y mueves los objetos manualmente. El Inspector es el panel de control detallado. Cuando seleccionas un objeto en el Viewport, el Inspector muestra todas sus propiedades numéricas y lógicas (posición exacta, visibilidad, texturas, scripts). Es la relación entre "lo que ves" y "cómo está configurado internamente".
+
+4. ¿Qué ventajas tiene crear escenas reutilizables (como el planeta)?
+-Mantenibilidad: Si decides cambiar el color o la lógica de todos los planetas de tu juego, solo tienes que editar la escena original una vez, y todas las instancias en todos los niveles se actualizarán automáticamente.
+-Organización: Permite dividir el trabajo en piezas pequeñas y manejables, facilitando que el proyecto sea escalable.
+-Encapsulación: Puedes probar el "planeta" de forma independiente en su propia escena para asegurarte de que funciona correctamente antes de ponerlo en el universo del juego.

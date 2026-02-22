@@ -1,0 +1,8 @@
+Resumen de la Documentación: Paso a Paso
+
+La sección "Paso a Paso" es la guía introductoria fundamental para entender la filosofía de diseño de Godot. Se divide en los siguientes pilares:
+
+-Nodos y Escenas: Introduce al usuario en la unidad básica de Godot: el Nodo. Explica cómo los nodos se combinan para formar Escenas, las cuales pueden ser desde un simple personaje hasta un nivel completo.
+-Instanciación: Enseña cómo las escenas pueden guardarse y reutilizarse dentro de otras escenas. Esto permite un flujo de trabajo modular donde los cambios en una escena "maestra" se reflejan en todas sus copias (instancias).
+-Scripting (GDScript): Introduce la lógica mediante código. Se explica cómo dar vida a los nodos usando GDScript, cubriendo el movimiento básico y la respuesta a las entradas del teclado/ratón.
+-Señales: Explica el sistema de comunicación de Godot. Las señales permiten que los objetos se comuniquen entre sí sin estar estrechamente acoplados (por ejemplo, que un enemigo avise a la interfaz cuando muere).
